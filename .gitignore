@@ -1,0 +1,19 @@
+# Secretos
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+dist/
+
+# Editores y SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
