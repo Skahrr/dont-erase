@@ -79,7 +79,6 @@ source = { virtual = "." }
 dependencies = [
     { name = "fastapi", version = "0.162.5", source = { registry = "https://pypi.org/simple" }, extra = ["standard"], marker = "python_full_version < '3.11'" },
     { name = "fastapi", version = "0.166.0", source = { registry = "https://pypi.org/simple" }, extra = ["standard"], marker = "python_full_version >= '3.11'" },
-    { name = "httpx" },
 ]
 
 [package.dev-dependencies]
@@ -88,10 +87,7 @@ dev = [
 ]
 
 [package.metadata]
-requires-dist = [
-    { name = "fastapi", extras = ["standard"], specifier = ">=0.162.5" },
-    { name = "httpx", specifier = ">=0.29.0" },
-]
+requires-dist = [{ name = "fastapi", extras = ["standard"], specifier = ">=0.162.5" }]
 
 [package.metadata.requires-dev]
 dev = [{ name = "pytest", specifier = ">=9.2.0" }]
