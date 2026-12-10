@@ -44,8 +44,8 @@ Cada tarjeta es un issue creado con la plantilla `.github/ISSUE_TEMPLATE/tarea.m
 
 | Columna | Qué pasa |
 |---|---|
-| **Backlog** | Aaron escribe la tarjeta: objetivo y criterios de aceptación. |
-| **Ready** | Claude la revisa como PM. Si es pequeña y comprobable, la aprueba y la mueve; si no, comenta qué falta. |
+| **Backlog** | Claude, como PM, escribe las tarjetas desgranando la hoja de ruta en pasos pequeños para aprender: objetivo, criterios de aceptación y qué se aprende. |
+| **Ready** | La siguiente tarjeta a hacer. Aaron la lee y pregunta lo que no entienda antes de empezar. |
 | **In progress** | Aaron trabaja en una rama propia. |
 | **Review** | Aaron abre el PR y Claude lo revisa. |
 | **Done** | Aprobado y fusionado. Aaron apunta lo aprendido en el diario. |
