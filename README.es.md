@@ -66,7 +66,16 @@ cp .env.example .env
 docker compose up -d   # arranca PostgreSQL y Redis
 ```
 
-Las instrucciones del backend y el frontend se añadirán según se vayan construyendo.
+### Backend
+
+```bash
+cd backend
+uv run fastapi dev main.py
+```
+
+Después abre http://127.0.0.1:8000/health.
+
+Las instrucciones del frontend se añadirán cuando exista.
 
 ## Licencia
 
