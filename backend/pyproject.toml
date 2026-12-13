@@ -11,4 +11,11 @@ dependencies = [
 [dependency-groups]
 dev = [
     "pytest>=9.2.0",
+    "ruff>=0.17.7",
 ]
+[tool.ruff]
+line-length = 79
+
+[tool.ruff.lint]
+
+extend-select = ["E501", "I"]
